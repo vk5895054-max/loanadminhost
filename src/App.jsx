@@ -34,6 +34,10 @@ import LoanCategoryDetailPage from './pages/categories/LoanCategoryDetailPage';
 import LoanCategoryCreatePage from './pages/categories/LoanCategoryCreatePage';
 import LoanCategoryEditPage from './pages/categories/LoanCategoryEditPage';
 
+// Banks
+import BanksListPage from './pages/banks/BanksListPage';
+import BankFormPage from './pages/banks/BankFormPage';
+
 // Repayments
 import RepaymentsListPage from './pages/repayments/RepaymentsListPage';
 import RecordRepaymentPage from './pages/repayments/RecordRepaymentPage';
@@ -96,6 +100,11 @@ export function App() {
               <Route path="/loan-categories/create" element={<LoanCategoryCreatePage />} />
               <Route path="/loan-categories/:id" element={<LoanCategoryDetailPage />} />
               <Route path="/loan-categories/:id/edit" element={<LoanCategoryEditPage />} />
+
+              {/* Supported Banks */}
+              <Route path="/banks" element={<BanksListPage />} />
+              <Route path="/banks/create" element={<BankFormPage />} />
+              <Route path="/banks/:id/edit" element={<BankFormPage />} />
 
               {/* Repayments */}
               <Route path="/repayments" element={<RepaymentsListPage />} />

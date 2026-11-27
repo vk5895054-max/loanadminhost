@@ -7,6 +7,7 @@ import {
   FileCheck2,
   Receipt,
   Layers,
+  Landmark,
   Sliders,
   DollarSign,
   Bell,
@@ -46,6 +47,7 @@ const navigationGroups = [
     title: 'PRODUCTS & TRANSACTIONS',
     items: [
       { label: 'Loan Categories', path: '/loan-categories', icon: Layers },
+      { label: 'Supported Banks & Logos', path: '/banks', icon: Landmark },
       { label: 'Transactions Ledger', path: '/transactions', icon: DollarSign },
       { label: 'Loan Configuration', path: '/loan-config', icon: Sliders },
     ],

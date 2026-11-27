@@ -179,3 +179,35 @@ export const reportService = {
     return res.data;
   },
 };
+
+export const bankService = {
+  getBanks: async (params = {}) => {
+    const res = await api.get('/admin/banks', { params });
+    return res.data;
+  },
+
+  searchLogos: async (query) => {
+    const res = await api.get('/admin/banks/search-logo', { params: { q: query } });
+    return res.data;
+  },
+
+  getBankById: async (id) => {
+    const res = await api.get(`/admin/banks/${id}`);
+    return res.data;
+  },
+
+  createBank: async (data) => {
+    const res = await api.post('/admin/banks', data);
+    return res.data;
+  },
+
+  updateBank: async (id, data) => {
+    const res = await api.patch(`/admin/banks/${id}`, data);
+    return res.data;
+  },
+
+  deleteBank: async (id) => {
+    const res = await api.delete(`/admin/banks/${id}`);
+    return res.data;
+  },
+};
