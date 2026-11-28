@@ -129,6 +129,18 @@ export const configService = {
   },
 };
 
+export const appVersionService = {
+  getConfig: async (platform = 'ALL') => {
+    const res = await api.get('/admin/app-version/config', { params: { platform } });
+    return res.data;
+  },
+
+  updateConfig: async (data) => {
+    const res = await api.put('/admin/app-version/config', data);
+    return res.data;
+  },
+};
+
 export const transactionService = {
   getTransactions: async (params = {}) => {
     const res = await api.get('/admin/transactions', { params });

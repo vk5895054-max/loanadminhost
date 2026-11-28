@@ -16,6 +16,7 @@ import {
   ChevronRight,
   LogOut,
   X,
+  Smartphone,
 } from 'lucide-react';
 import authService from '../../services/authService';
 import Logo from '../common/Logo';
@@ -50,6 +51,7 @@ const navigationGroups = [
       { label: 'Supported Banks & Logos', path: '/banks', icon: Landmark },
       { label: 'Transactions Ledger', path: '/transactions', icon: DollarSign },
       { label: 'Loan Configuration', path: '/loan-config', icon: Sliders },
+      { label: 'App Version Control', path: '/app-config', icon: Smartphone },
     ],
   },
   {

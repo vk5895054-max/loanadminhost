@@ -45,6 +45,8 @@ import RecordRepaymentPage from './pages/repayments/RecordRepaymentPage';
 // Config
 import LoanConfigPage from './pages/settings/LoanConfigPage';
 import LoanConfigEditPage from './pages/settings/LoanConfigEditPage';
+import AppVersionConfigPage from './pages/settings/AppVersionConfigPage';
+import AppVersionConfigEditPage from './pages/settings/AppVersionConfigEditPage';
 
 // KYC
 import KycListPage from './pages/kyc/KycListPage';
@@ -113,6 +115,10 @@ export function App() {
               {/* Loan Config */}
               <Route path="/loan-config" element={<LoanConfigPage />} />
               <Route path="/loan-config/edit" element={<LoanConfigEditPage />} />
+
+              {/* App Version Config */}
+              <Route path="/app-config" element={<AppVersionConfigPage />} />
+              <Route path="/app-config/edit" element={<AppVersionConfigEditPage />} />
 
               {/* KYC */}
               <Route path="/kyc" element={<KycListPage />} />
